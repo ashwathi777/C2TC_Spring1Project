@@ -1,0 +1,5 @@
+package com.tnsif.customerservice.repository;
+
+public interface CustomerRepository {
+
+}

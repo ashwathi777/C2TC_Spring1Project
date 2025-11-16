@@ -1,0 +1,5 @@
+package com.tnsif.customerservice.entity;
+
+public class Customer {
+
+}

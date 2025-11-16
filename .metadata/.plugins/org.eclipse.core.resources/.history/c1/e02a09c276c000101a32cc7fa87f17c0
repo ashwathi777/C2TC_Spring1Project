@@ -1,0 +1,6 @@
+package com.tnsif.customerservice.service;
+
+public class CustomerService {
+	
+	private final CustomerRepository customerRepository;
+}

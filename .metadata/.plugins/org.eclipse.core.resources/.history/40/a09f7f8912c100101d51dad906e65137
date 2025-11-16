@@ -1,0 +1,12 @@
+package com.tnsif.customerservice.controller;
+
+import com.tnsif.customerservice.service.CustomerService;
+
+public class CustomerController {
+    private final CustomerService customerService;
+
+	public CustomerService getCustomerService() {
+		return customerService;
+	}
+   
+}
